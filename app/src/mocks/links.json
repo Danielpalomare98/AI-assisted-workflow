@@ -1,0 +1,6 @@
+[
+  { "label": "Valid link", "token": "valid-7f3a9c", "status": "valid", "expiresAt": "2099-01-01T00:00:00Z" },
+  { "label": "Expired link", "token": "old-2b81d4", "status": "valid", "expiresAt": "2026-01-01T00:00:00Z" },
+  { "label": "Used link", "token": "used-91c0ee", "status": "used", "expiresAt": "2099-01-01T00:00:00Z" },
+  { "label": "Link not valid", "token": "abc", "status": null, "expiresAt": null }
+]

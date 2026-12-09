@@ -1,0 +1,9 @@
+{
+  "delayMs": 800,
+  "saveFails": false,
+  "showDevShortcut": false,
+  "onboardingDone": false,
+  "loadUsersFails": false,
+  "saveUserFails": false,
+  "deleteUserFails": false
+}
